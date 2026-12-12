@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="110%" r="75%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity=".45"/>
+      <stop offset="60%" stop-color="#34d399" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="0" x2="1">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="#000"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <path d="M0 262 C 260 210, 420 300, 640 250 S 1020 200, 1280 246" fill="none" stroke="url(#wave)" stroke-width="2"/>
+  <path d="M0 282 C 300 236, 470 318, 660 272 S 1040 226, 1280 268" fill="none" stroke="url(#wave)" stroke-width="1" opacity=".5"/>
+  <g transform="translate(424 92) scale(.125)">
+    <circle cx="256" cy="256" r="256" fill="#42E7C3"/>
+    <path d="M146 416C185 265 255 150 360 75L280 225H355L205 350Z" fill="#fff"/>
+  </g>
+  <text x="508" y="140" fill="#fafafa" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1">Medusa Cloud</text>
+  <text x="640" y="200" text-anchor="middle" fill="#a1a1aa" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="24">Construa, orquestre e <tspan fill="#34d399" font-weight="600">governe</tspan> agentes de IA em escala</text>
+</svg>
