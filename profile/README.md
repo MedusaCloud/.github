@@ -15,7 +15,7 @@
 A **Medusa Cloud** é uma plataforma brasileira para construir, orquestrar e governar agentes de IA,
 com observabilidade, controle de custo e LGPD desde o início.
 
-| | |
+| Produto | O que faz |
 |---|---|
 | **Agente Studio** | Agentes que atendem seus clientes, montados sem código, com o provedor de LLM que você escolher. |
 | **Medusa Extension** | A IA da Medusa dentro da sua IDE: lê o projeto, escreve código e roda comandos, com o custo no seu painel. |
